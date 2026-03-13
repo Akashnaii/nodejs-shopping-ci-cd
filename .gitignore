@@ -1,0 +1,8 @@
+.idea
+.vscode
+node_modules
+data
+access.log
+.env
+node_modules
+data
